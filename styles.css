@@ -1,0 +1,226 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Metal+Mania&display=swap');
+
+:root {
+    --preto-metallica: #000000;
+    --cinza-escuro: #1a1a1a;
+    --prata: #C0C0C0;
+    --vermelho-metal: #8B0000;
+    --branco: #ffffff;
+}
+
+body {
+    font-size: 1rem;
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--preto-metallica);
+    color: var(--branco);
+}
+
+header {
+    background-color: var(--cinza-escuro);
+    border-bottom: 2px solid var(--prata);
+}
+
+section {
+    padding-bottom: 5rem;
+}
+
+.nav-img {
+    height: 60px;
+    width: auto;
+}
+
+.nav-link {
+    color: var(--prata);
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--vermelho-metal);
+}
+
+.inicio-fundo {
+    background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('img/metallica-concert-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    width: 100%;
+    height: 606px;
+    padding: 40px;
+    margin: 0 auto;
+    border: 2px solid var(--prata);
+}
+
+.esquerda-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.botao-inicio {
+    background-color: var(--vermelho-metal);
+    border-radius: 30px;
+    border: 2px solid var(--prata);
+    width: 14em;
+    height: 3em;
+    align-content: center;
+    transition: all 0.3s ease;
+}
+
+.botao-inicio:hover {
+    background-color: var(--prata);
+    color: var(--preto-metallica);
+    transform: translateY(-2px);
+}
+
+.display-4 {
+    text-shadow: 3px 3px 0px var(--vermelho-metal);
+    font-family: 'Metal Mania', cursive;
+}
+
+#historia {
+    position: relative;
+    padding-top: 5rem;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    background: var(--cinza-escuro);
+    border-radius: 20px;
+    padding: 3rem;
+    border: 1px solid var(--prata);
+}
+
+#historia .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+}
+
+h2 {
+    font-family: 'Metal Mania', cursive;
+    font-size: 2.5em;
+    font-style: normal;
+    color: var(--prata);
+    text-shadow: 2px 2px 0px var(--vermelho-metal);
+}
+
+h3 {
+    font-family: 'Metal Mania', cursive;
+    color: var(--vermelho-metal);
+    font-size: 1.8em;
+}
+
+#galeria {
+    background-color: var(--cinza-escuro);
+    border-radius: 20px;
+    margin: 2rem 0;
+    padding: 2rem;
+    border: 1px solid var(--prata);
+}
+
+.fundo-galeria {
+    background: transparent;
+}
+
+#galeria img {
+    transition: transform 0.3s ease;
+    border: 2px solid var(--prata);
+}
+
+#galeria img:hover {
+    transform: scale(1.05);
+}
+
+#contato {
+    background-image: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('img/metallica-stage.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 4rem 0;
+    border-radius: 20px;
+    border: 2px solid var(--prata);
+}
+
+.formulario {
+    background-color: var(--cinza-escuro);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(192, 192, 192, 0.3);
+    font-weight: bold;
+    border: 1px solid var(--prata);
+}
+
+.formulario h2 {
+    color: var(--prata);
+}
+
+.formulario button {
+    background-color: var(--vermelho-metal);
+    border: 2px solid var(--prata);
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.formulario button:hover {
+    background-color: var(--prata);
+    color: var(--preto-metallica);
+    transform: translateY(-2px);
+}
+
+.form-control {
+    background-color: var(--preto-metallica);
+    border: 1px solid var(--prata);
+    color: var(--branco);
+}
+
+.form-control:focus {
+    background-color: var(--preto-metallica);
+    border-color: var(--vermelho-metal);
+    color: var(--branco);
+    box-shadow: 0 0 0 0.2rem rgba(139, 0, 0, 0.25);
+}
+
+.form-control::placeholder {
+    color: var(--prata);
+}
+
+footer {
+    background-color: var(--cinza-escuro);
+    border-top: 2px solid var(--prata);
+    color: var(--prata);
+}
+
+footer i {
+    font-size: 1.5rem;
+    margin: 0 10px;
+    color: var(--prata);
+    transition: color 0.3s ease;
+}
+
+footer i:hover {
+    color: var(--vermelho-metal);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .inicio-fundo {
+        height: 400px;
+        padding: 20px;
+    }
+    
+    .display-4 {
+        font-size: 2rem;
+    }
+    
+    h2 {
+        font-size: 2rem;
+    }
+    
+    .nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
